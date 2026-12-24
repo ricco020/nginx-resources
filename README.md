@@ -42,6 +42,7 @@ This list is maintained by [Frederic Cambus](https://www.cambus.net). For update
 ## Security
 
 - [BunkerWeb - Next-generation, open-source Web Application Firewall (WAF) based on Nginx](https://www.bunkerweb.io)
+- [HTTP Security Headers Checker - scans a URL and generates the matching `add_header ... always` lines for Nginx](https://alexi.sh/tools/http-security-headers)
 
 ## Tutorials
 
